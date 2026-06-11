@@ -1,0 +1,30 @@
+# Never commit OpenClaw secrets or state, even if copied into this repo by mistake.
+openclaw.json
+openclaw.json.*
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+service-env/
+state/
+browser/
+*.env
+.env
+.env.*
+*-env.sh
+
+# Keys / credentials
+id_ed25519
+id_ed25519.pub
+*.pem
+*.key
+*.p8
+*_token*
+*secret*
+*credential*
+
+# Logs (may contain message content / phone numbers)
+*.log
+logs/
+
+# macOS
+.DS_Store
